@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Gate Entry"
+  },
+  "ui5AppDetails": {
+    "appId": "zmmgatein"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_3A580CA8542CF6FC62AA8A41221CD69E5CB1C051_TM",
+    "semanticObject": "zmm_gate",
+    "action": "display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_3A580CA8542CF6FC62AA8A41221CD69E5CB1C051_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Gate Entry",
+        "icon": "sap-icon://shipping-status"
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Gate Entry for Purchase(Unloading)"
+  },
+  "ui5AppDetails": {
+    "appId": "zgateentryv4"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_A321BC17AF38252158ADD33DEC419C947B719F5C_TM",
+    "semanticObject": "zgate_entry_v4",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_A321BC17AF38252158ADD33DEC419C947B719F5C_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Gate Entry for Purchase(Unloading)",
+        "icon": "sap-icon://shipping-status"
+      }
+    }
+  ]
+}

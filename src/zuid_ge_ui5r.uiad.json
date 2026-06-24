@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "User ID"
+  },
+  "ui5AppDetails": {
+    "appId": "zuidge"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_BB92D24492D1400A2FFF072C8131F8B7774B4688_TM",
+    "semanticObject": "zuid_ge",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_BB92D24492D1400A2FFF072C8131F8B7774B4688_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "User ID",
+        "icon": "sap-icon://employee"
+      }
+    }
+  ]
+}

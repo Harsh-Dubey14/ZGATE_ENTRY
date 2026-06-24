@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Gate Entry for Sales(Loading)"
+  },
+  "ui5AppDetails": {
+    "appId": "zgateoutv4"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_18087C7DDFF2D0FDE0F432E12A7B5A36EB186363_TM",
+    "semanticObject": "zgate_out_v4",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_18087C7DDFF2D0FDE0F432E12A7B5A36EB186363_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Gate Entry for Sales(Loading)",
+        "icon": "sap-icon://shipping-status"
+      }
+    }
+  ]
+}

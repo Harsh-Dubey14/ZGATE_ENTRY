@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "RGP/NRGP"
+  },
+  "ui5AppDetails": {
+    "appId": "zrgpv4"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_F8418C8C5D40E2642D8DD849B3EACFB7184E8410_TM",
+    "semanticObject": "zrgp_v4",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_F8418C8C5D40E2642D8DD849B3EACFB7184E8410_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "RGP/NRGP",
+        "icon": "sap-icon://shipping-status"
+      }
+    }
+  ]
+}
